@@ -86,7 +86,7 @@ I care about code that actually runs in production — containerized, tested, de
 
 <br/>
 
-**AI-Powered Document Processing Pipeline** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Redis` `Celery` `Ollama` `Docker`
+**DocuFlow** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Redis` `Celery` `Ollama` `Docker`
 <br/>*AI-Powered Document Processing Tool — 02/2025*
 
 Automating document data entry with a Vision LLM pipeline. 3-step extraction: image-to-text → structured parsing → data extraction via prompt engineering. Runs on an on-premise AI server with GPU-accelerated infrastructure with containerized inference endpoints.
@@ -100,28 +100,28 @@ Autonomous real-time microservices for smart city data ingestion via Kafka. ML p
 
 ---
 
-**Bulk Document Export Tool** &nbsp;·&nbsp; `FastAPI` `React` `TypeScript` `Docker`
+**BulkDocs** &nbsp;·&nbsp; `FastAPI` `React` `TypeScript` `Docker`
 <br/>*Bulk PDF Export Tool — 03/2026*
 
 Bulk-retrieves PDF attachments from ERP, handles 60+ documents per batch. Full lifecycle in **3 days**: Docker Compose → dev → tests → CI/CD → deployment.
 
 ---
 
-**Centralized Reporting Platform** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Nginx` `Docker`
+**DataHub** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Nginx` `Docker`
 <br/>*Centralized Internal Reporting Platform — 02/2025*
 
 Multi-user dashboard with RBAC, full audit trails, interactive charts, configurable SQL-backed data tables. Used daily across logistics departments.
 
 ---
 
-**Real-Time Operational Monitoring System** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Raspberry Pi`
+**LiveOps** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Raspberry Pi`
 <br/>*Real-Time WMS Display App — 10/2024*
 
 Live operational monitoring displayed on distributed edge devices. IP-based auto-routing with automated device configuration. Deployed via GitHub Actions.
 
 ---
 
-**External B2B Platform** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Docker` &nbsp;·&nbsp; 
+**LogiLink** &nbsp;·&nbsp; `FastAPI` `React` `PostgreSQL` `Docker` &nbsp;·&nbsp; 
 <br/>*(In Active Development — 03/2026)*
 
 First external B2B platform at the company. Dual-role: contractors track container statuses, depot staff manages operations. Production-grade security: rate limiting, auth hardening, zero-defect tolerance.
